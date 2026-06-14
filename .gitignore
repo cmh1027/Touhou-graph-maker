@@ -1,0 +1,25 @@
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Neo4j database files
+neo4j_data/
+
+# Uploaded images
+backend/static/images/
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+*.pyc
+__pycache__/
+
+# Environment variables
+.env
+**/.env
+
+# OS
+.DS_Store
+Thumbs.db
